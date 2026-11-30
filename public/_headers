@@ -1,0 +1,5 @@
+/*
+  x-frame-options: SAMEORIGIN
+  referrer-policy: no-referrer
+/api/*
+  cache-control: no-store
